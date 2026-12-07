@@ -1,6 +1,6 @@
 INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
 Practical File - Batch 2026, B.E. (CSE), Semester 1
-Submitted by: Tanvi | Roll No.: 2610990006
+Submitted by: Shreya | Roll No.: 2610990984
 Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
 
 EXPERIMENT NO. 16: Pseudo-classes and Pseudo-elements
