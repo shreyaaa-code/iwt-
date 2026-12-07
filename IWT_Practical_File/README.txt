@@ -1,10 +1,10 @@
 INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
-Name: Tanvi | Roll No.: 2610990006 | B.E. (CSE), Sem 1, Chitkara University, Punjab
+Name: Shreya | Roll No.: 2610990984 | B.E. (CSE), Sem 1, Chitkara University, Punjab
 Submitted to: Dr. Abhishek Khanna
 
 FOLDER STRUCTURE
 IWT_Practical_File/
-  IWT_Practical_File_Tanvi_2610990006.pdf   <- full practical file with output screenshots
+  IWT_Practical_File_Shreya_2610990984.pdf   <- full practical file with output screenshots
   Practical_1/ ... Practical_24/            <- one folder per experiment
       Practical_N.html                      <- program
       Practical_N_Aim.txt                   <- aim and relevant details
